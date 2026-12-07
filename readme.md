@@ -5,6 +5,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Developer
 
 - [Awesome Autocomplete For Github](https://github.com/algolia/github-awesome-autocomplete) - Adds autocomplete for GitHub's search bar.
+- [Chat2Local](https://github.com/umbrellayusan/Chat2Local) - Open-source extension paired with a zero-dependency Python 3.10+ 127.0.0.1 sandbox that connects Gemini, ChatGPT, Claude, and DeepSeek web tabs to locked local codebases with `.env`/key protection and Reverse MCP File-Sink.
 - [CodeWing](https://chrome.google.com/webstore/detail/codewing-github-code-navi/njkkfaliiinmkcckepjdmgbmjljfdeee) - Next level code navigation for GitHub.
 - [Chrome Dev Tools Dark Theme](https://github.com/mauricecruz/chrome-devtools-zerodarkmatrix-theme) - Simply adds night theme to Chrome dev tools.
 - [Daily](https://chrome.google.com/webstore/detail/daily-20-source-for-busy/jlmpjdjjbgclbocgajdjefcidcncaied) — Replaces your new tab with curated latest dev articles.
