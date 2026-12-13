@@ -5,6 +5,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Developer
 
 - [Awesome Autocomplete For Github](https://github.com/algolia/github-awesome-autocomplete) - Adds autocomplete for GitHub's search bar.
+- [API & JSON Workbench](https://chromewebstore.google.com/detail/kiedkmclcnejahfgpioleffjgfghncfk) - Local-first side-panel extension for inspecting live Fetch/XHR payloads, testing requests, injecting mock overrides, and diffing JSON responses.
 - [CodeWing](https://chrome.google.com/webstore/detail/codewing-github-code-navi/njkkfaliiinmkcckepjdmgbmjljfdeee) - Next level code navigation for GitHub.
 - [Chrome Dev Tools Dark Theme](https://github.com/mauricecruz/chrome-devtools-zerodarkmatrix-theme) - Simply adds night theme to Chrome dev tools.
 - [Daily](https://chrome.google.com/webstore/detail/daily-20-source-for-busy/jlmpjdjjbgclbocgajdjefcidcncaied) — Replaces your new tab with curated latest dev articles.
