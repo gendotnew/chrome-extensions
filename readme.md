@@ -35,10 +35,12 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Surfingkeys](https://github.com/brookhong/Surfingkeys) - Map your keys for web surfing, expand your browser with javascript and keyboard.
 - [1Password extension](https://chrome.google.com/webstore/detail/1password-extension-deskt/aomjjhallfgjeglblehebfpbcfeobpgk) - Extends the 1Password app.
 - [1Password](https://agilebits.com/onepassword/extensions) - Extension for [1Password app](https://1password.com/).
+- [AdBlock Network](https://adblock.network) - Local Manifest V3 firewall and tracker blocker for Chrome, Firefox, Edge, and Whale.
 - [Bypass Paywalls](https://github.com/iamadamdev/bypass-paywalls-chrome) - Most comprehensive paywall bypasser on the internet. Bypass paywall of many news sites.
 - [CiteMe](https://citeme.app) - AI-powered academic citation generator that searches 11+ databases and formats references in 40+ citation styles including APA, MLA, Chicago, Harvard, and IEEE.
 - [Cookie AutoDelete](https://chrome.google.com/webstore/detail/cookie-autodelete/fhcgjolkccmbidfldomjliifgaodjagh) - Control your cookies! Auto-delete unused cookies from your closed tabs while keeping the ones you want.
 - [Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete) - Extension that deletes cookies as soon as the tab closes. [Documentation](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/Documentation) and [FAQ](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete/wiki/FAQ:-Common-Questions-and-Issues).
+- [Comfort Vision](https://comfort.vision) - Screen ergonomics and blue-light filter tool to reduce eye strain across Chrome, Firefox, Edge, and Whale.
 - [cVim](https://chrome.google.com/webstore/detail/cvim/ihlenndgcmojhcghmfjfneahoeklbjjh?hl=en) - Vim-like bindings.
 - [Dark Reader](https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh) - Enables Dark Mode on websites like Facebook, Medium, Twitter, Google Maps and GitHub.
 - [Decentraleyes](https://chrome.google.com/webstore/detail/decentraleyes/ldpochfccmkkmhdbclfhpagapcfdljkj) - Protects you against tracking through "free", centralized, content delivery.
@@ -81,6 +83,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Vimium](https://chrome.google.com/webstore/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb) - Adds powerful vim keybindings to Chrome. Navigating pages with hjkl, clicking on links from your keyboard and a lot more.
 - [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) - Provides userscript support for browsers.
 - [Violentmonkey](https://github.com/violentmonkey/violentmonkey) - Provides userscripts support for browsers.
+- [Volume Audio](https://volume.audio) - Tab audio booster up to 1000% with a multi-band equalizer for Chrome, Edge, and Whale.
 - [Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer/gppongmhjkpfnbhagpmjfkannfbllamg) - Can identify the technologies that were used to build a particular website you are viewing.
 - [Toast.log](https://toastlog.com/) - Get console errors right on your page.
 - [Search by Image](https://github.com/dessant/search-by-image) - Browser extension for reverse image search.
