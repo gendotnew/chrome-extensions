@@ -4,6 +4,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Developer
 
+- [Agent Inspecto](https://github.com/dankezo/agent-inspecto) - Open-source browser extension + MCP bridge letting AI coding agents inspect a live page's DOM, console, network and accessibility tree in the owner's signed-in browser, for authorized testing.
 - [Awesome Autocomplete For Github](https://github.com/algolia/github-awesome-autocomplete) - Adds autocomplete for GitHub's search bar.
 - [CodeWing](https://chrome.google.com/webstore/detail/codewing-github-code-navi/njkkfaliiinmkcckepjdmgbmjljfdeee) - Next level code navigation for GitHub.
 - [Chrome Dev Tools Dark Theme](https://github.com/mauricecruz/chrome-devtools-zerodarkmatrix-theme) - Simply adds night theme to Chrome dev tools.
