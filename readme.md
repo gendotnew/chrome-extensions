@@ -87,6 +87,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension for viewing archived and cached versions of web pages.
 - [Buster](https://github.com/dessant/buster) - Captcha solver extension for humans.
 - [SimpleLogin](https://github.com/simple-login/browser-extension) - Protect your email address using email alias. 100% open source and can be self-hosted.
+- [BlueBlox AI Sidebar](https://chromewebstore.google.com/detail/jdjehhhgpdkjlppnfhdcakabingjpodg) - Free no-login AI sidebar (1.18 MB, 5+1 MV3 permissions) running Gemini 4 Helium and DeepSeek V4.1 Flash side by side via Alt+S for webpage, YouTube [MM:SS], and 5 MB PDF/Word/Excel Q&A plus 58-language in-place translation.
+
 
 [![CC4](https://img.shields.io/badge/license-CC4-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://creativecommons.org/licenses/by/4.0/)
 [![Lists](https://img.shields.io/badge/-more%20lists-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://github.com/learn-anything/curated-lists)
