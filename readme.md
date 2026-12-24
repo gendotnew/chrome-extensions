@@ -43,6 +43,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Dark Reader](https://chrome.google.com/webstore/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh) - Enables Dark Mode on websites like Facebook, Medium, Twitter, Google Maps and GitHub.
 - [Decentraleyes](https://chrome.google.com/webstore/detail/decentraleyes/ldpochfccmkkmhdbclfhpagapcfdljkj) - Protects you against tracking through "free", centralized, content delivery.
 - [Pinboard Pro](https://github.com/richardkall/pinboard-pro-chrome-extension) - Google Chrome extension for Pinboard.in.
+- [Playlist Exporter for YouTube](https://chromewebstore.google.com/detail/lmmnokoophoddddlkpkmjlojlnlnipja) - Exports a whole YouTube playlist to CSV, JSON or a TXT list of links, scrolling long playlists automatically.
 - [Decentraleyes](https://github.com/Synzvato/decentraleyes) - Improves privacy by intercepting requests to large third-party CDNs ([more info](https://github.com/Synzvato/decentraleyes/wiki/Simple-Introduction)).
 - [Empty New Tab Page (Black)](https://chrome.google.com/webstore/detail/empty-new-tab-page-black/fllomkdgoahjlgcblpldnpjcilipjelp) - Change new tab to open empty black page instead of default top sites.
 - [Empty New Tab Page](https://chrome.google.com/webstore/detail/empty-new-tab-page/dpjamkmjmigaoobjbekmfgabipmfilij) - Change new tab to open empty page instead of default top sites.
@@ -82,6 +83,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) - Provides userscript support for browsers.
 - [Violentmonkey](https://github.com/violentmonkey/violentmonkey) - Provides userscripts support for browsers.
 - [Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer/gppongmhjkpfnbhagpmjfkannfbllamg) - Can identify the technologies that were used to build a particular website you are viewing.
+- [Watch Later Cleaner for YouTube](https://chromewebstore.google.com/detail/ekgnbklljchnfllchaaanbfkfpophehd) - Backs up the YouTube Watch Later list to CSV, then bulk removes all, watched, unavailable or the first N videos.
 - [Toast.log](https://toastlog.com/) - Get console errors right on your page.
 - [Search by Image](https://github.com/dessant/search-by-image) - Browser extension for reverse image search.
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension for viewing archived and cached versions of web pages.
