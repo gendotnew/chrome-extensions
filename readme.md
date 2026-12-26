@@ -87,6 +87,8 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Web Archives](https://github.com/dessant/web-archives) - Browser extension for viewing archived and cached versions of web pages.
 - [Buster](https://github.com/dessant/buster) - Captcha solver extension for humans.
 - [SimpleLogin](https://github.com/simple-login/browser-extension) - Protect your email address using email alias. 100% open source and can be self-hosted.
+- [Add to Calendar](https://chromewebstore.google.com/detail/add-to-calendar/mhdojfnnafncbfaeepfbijinpbkdeaif) - Fills in the title, date, time and place of an event from the page you are on, then saves it to Google Calendar or an .ics file. Free for 5 adds a month.
+- [Clean Feed](https://chromewebstore.google.com/detail/clean-feed-simple-feed-fo/kbgdobgilgbdekpgnaeehanaplpekcpm) - Turns X, LinkedIn, Facebook and Instagram black and white and hides images and video, so you only see the text. Free for 1 day, then paid once.
 
 [![CC4](https://img.shields.io/badge/license-CC4-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://creativecommons.org/licenses/by/4.0/)
 [![Lists](https://img.shields.io/badge/-more%20lists-0a0a0a.svg?style=flat&colorA=0a0a0a)](https://github.com/learn-anything/curated-lists)
