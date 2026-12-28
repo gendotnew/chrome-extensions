@@ -81,6 +81,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Vimium](https://chrome.google.com/webstore/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb) - Adds powerful vim keybindings to Chrome. Navigating pages with hjkl, clicking on links from your keyboard and a lot more.
 - [Violentmonkey](https://chrome.google.com/webstore/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) - Provides userscript support for browsers.
 - [Violentmonkey](https://github.com/violentmonkey/violentmonkey) - Provides userscripts support for browsers.
+- [WA Folders](https://wafolders.com/?utm_source=github&utm_medium=awesome_list&utm_campaign=b1_outbox&utm_content=20261228-gendotnew-chrome-extensions) - Organizes WhatsApp Web with folder tabs, color labels, search, chat export, and follow-up reminders (10 folders and 10 exports a day free; Pro US$4.99 once; data stays in the browser).
 - [Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer/gppongmhjkpfnbhagpmjfkannfbllamg) - Can identify the technologies that were used to build a particular website you are viewing.
 - [Toast.log](https://toastlog.com/) - Get console errors right on your page.
 - [Search by Image](https://github.com/dessant/search-by-image) - Browser extension for reverse image search.
