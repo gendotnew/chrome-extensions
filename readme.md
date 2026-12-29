@@ -28,6 +28,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Lovely forks](https://github.com/musically-ut/lovely-forks) - Show notable forks of GitHub repositories under their names.
 - [WhatRun](https://chrome.google.com/webstore/detail/whatruns/cmkdbmfndkfgebldhnkbfhlneefdaaip) - Discover what runs a website.
 - [PR Monitor](https://chrome.google.com/webstore/detail/pr-monitor/pneldbfhblmldbhmkolclpkijgnjcmng) - Browser extension to keep track of incoming and outgoing PRs. ([Code](https://github.com/fwouts/prmonitor))
+- [Frontier AI Feed Reader](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk) - Zero-dependency RSS/Atom reader sorting 17 frontier AI labs and engineering blogs into 7 layers across New Tab and Side Panel, with instant search and OPML export. ([Code](https://github.com/amir-h-rassafi/frontier-rss-reader))
 
 ## General
 
