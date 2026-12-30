@@ -4,6 +4,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## Developer
 
+- [ACRDraft](https://chromewebstore.google.com/detail/fgaddndcmhkfjecfiajhgnfpjafacpef) - Local-first WCAG 2.1 A/AA accessibility scanner and ACR drafting workbench for logged-in web apps.
 - [Awesome Autocomplete For Github](https://github.com/algolia/github-awesome-autocomplete) - Adds autocomplete for GitHub's search bar.
 - [CodeWing](https://chrome.google.com/webstore/detail/codewing-github-code-navi/njkkfaliiinmkcckepjdmgbmjljfdeee) - Next level code navigation for GitHub.
 - [Chrome Dev Tools Dark Theme](https://github.com/mauricecruz/chrome-devtools-zerodarkmatrix-theme) - Simply adds night theme to Chrome dev tools.
