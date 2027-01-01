@@ -31,6 +31,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 ## General
 
+- [AdPack](https://chromewebstore.google.com/detail/iojplgllcfjloghcfjfkmgjmeigcbnia) - Local-first Chrome Side Panel for public Meta Ad Library research that exports UTF-8 BOM CSV/JSON creative briefs and offline reference packs with zero cloud storage.
 - [Tabli](https://chrome.google.com/webstore/detail/tabli/igeehkedfibbnhbfponhjjplpkeomghi) - Simple, powerful tab manager.
 - [Surfingkeys](https://github.com/brookhong/Surfingkeys) - Map your keys for web surfing, expand your browser with javascript and keyboard.
 - [1Password extension](https://chrome.google.com/webstore/detail/1password-extension-deskt/aomjjhallfgjeglblehebfpbcfeobpgk) - Extends the 1Password app.
